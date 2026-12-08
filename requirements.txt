@@ -1,0 +1,15 @@
+torch
+transformers
+datasets
+accelerate
+peft
+bitsandbytes
+trl
+evaluate
+scikit-learn
+wandb
+captum
+pyyaml
+pandas
+matplotlib
+gradio
