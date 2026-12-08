@@ -16,3 +16,5 @@ Sonra quantization ile hız-bellek kıyası ve Captum ile açıklanabilirlik.
 - Her deneyde seed sabit; sonuçlar W&B'ye ve results/ klasörüne kaydedilsin.
 - Kod okunabilir olsun, fonksiyonlar kısa ve açıklamalı.
 - Büyük bir değişiklikten önce plan sun, onayımı bekle.
+- Bana her zaman Türkçe cevap ver.
+- Koddaki isimler (fonksiyon, değişken, dosya adı, config anahtarları) İngilizce olsun; yorumlar ve docstring'ler Türkçe yazılsın.
