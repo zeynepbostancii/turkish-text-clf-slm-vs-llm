@@ -13,7 +13,7 @@ Sonra quantization ile hız-bellek kıyası ve Captum ile açıklanabilirlik.
 ## Kurallar
 - Python, Hugging Face (transformers, datasets, peft, bitsandbytes, trl), PyTorch.
 - Tüm ayarlar configs/ altında YAML dosyalarında; kodda sabit değer yok.
-- Her deneyde seed sabit; sonuçlar W&B'ye ve results/ klasörüne kaydedilsin.
+- Her deneyde seed sabit; eğitim kayıtları TensorBoard'a, sonuçlar results/ klasörüne kaydedilsin.
 - Kod okunabilir olsun, fonksiyonlar kısa ve açıklamalı.
 - Büyük bir değişiklikten önce plan sun, onayımı bekle.
 - Bana her zaman Türkçe cevap ver.

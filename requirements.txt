@@ -7,7 +7,7 @@ bitsandbytes
 trl
 evaluate
 scikit-learn
-wandb
+tensorboard
 captum
 pyyaml
 pandas
