@@ -1,0 +1,3 @@
+train_size,precision,prompt,accuracy,macro_f1
+0,fp16,described,0.5623342175066313,0.48888275742598053
+0,4bit,described,0.4946949602122016,0.42735356078279524
